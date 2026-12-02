@@ -1046,3 +1046,9 @@ Java的Stream API让集合操作从命令式转向声明式，正如Spring Cloud
 今天的学习记录：
 Spring AI框架的设计哲学是'让AI成为Spring生态的一等公民'——就像当年Spring Data统一了数据访问，Spring AI正在统一LLM集成的编程模型。
 
+
+### 2026-12-02
+
+今天的学习记录：
+Docker Compose到Kubernetes的跃迁，本质是从'运维脚本'到'声明式期望状态'的思维转变——这和AI Agent从'规则引擎'到'目标驱动'的进化如出一辙。
+
