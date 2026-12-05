@@ -1058,3 +1058,9 @@ Docker Compose到Kubernetes的跃迁，本质是从'运维脚本'到'声明式�
 今天的学习记录：
 Spring Security的过滤器链模式教会我们：安全不是一道门，而是一条流水线——每一环都有明确的职责，这与AI Agent的Pipeline架构不谋而合。
 
+
+### 2026-12-05
+
+今天的学习记录：
+Spring Boot 3的AOT编译让我们看到Java在云原生时代的进化方向——更快的启动速度、更低的内存占用，GraalVM正在重塑Java微服务的部署形态。
+
