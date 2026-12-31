@@ -1214,3 +1214,9 @@ Java的Stream API让集合操作从命令式转向声明式，正如Spring Cloud
 今天的学习记录：
 Spring Boot 3的AOT编译让我们看到Java在云原生时代的进化方向——更快的启动速度、更低的内存占用，GraalVM正在重塑Java微服务的部署形态。
 
+
+### 2026-12-31
+
+今天的学习记录：
+Docker Compose到Kubernetes的跃迁，本质是从'运维脚本'到'声明式期望状态'的思维转变——这和AI Agent从'规则引擎'到'目标驱动'的进化如出一辙。
+
